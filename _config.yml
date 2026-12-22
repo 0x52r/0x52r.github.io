@@ -1,5 +1,6 @@
 # 0x52r — building in the dark
-# Anonymous by design: no real name, no email, no analytics, no comments.
+# Anonymous by design: no real name, no email, no comments.
+# Private GoatCounter analytics only; no public pageview counter.
 
 theme: jekyll-theme-chirpy
 lang: en
@@ -20,6 +21,13 @@ social:
   name: 0x52r
   links:
     - https://github.com/0x52r
+
+analytics:
+  goatcounter:
+    id: 0x52r
+
+# pageviews.provider intentionally unset: visit counts stay private
+# in the GoatCounter dashboard and are not shown on posts.
 
 theme_mode: dark
 avatar: /assets/img/avatar.svg
