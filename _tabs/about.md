@@ -14,6 +14,8 @@ included. Posts are bilingual: English first, Portuguese below.
 First project: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
 paste a suspicious link, get a plain-language verdict: scam or not, and why.
 
+More projects: see the [Tools](/tools/) page.
+
 ---
 
 ## 0x52 = 'R'
@@ -28,3 +30,5 @@ embaixo.
 Primeiro projeto: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
 cole um link suspeito e receba um veredito em linguagem simples: é golpe ou
 não, e por quê.
+
+Mais projetos: veja a página [Ferramentas / Tools](/tools/).
