@@ -11,7 +11,8 @@ Practical tools built while learning cybersecurity in public.
 
 Paste a suspicious link. Get a plain-English (and PT-BR) verdict: scam or not — and why.
 
-- Zero dependencies (Python 3.9+)
+- Zero dependencies (Python 3.10+)
+- Current release: v0.3.1
 - Classic phishing signals: brand impersonation, typosquatting, shorteners, domain age, urgency words, and more
 - Bilingual explanations for non-technical users
 - JSON output available for scripting
@@ -32,7 +33,8 @@ Ferramentas práticas construídas enquanto aprendo cibersegurança em público.
 
 Cole um link suspeito e receba um veredito em português simples: parece golpe ou não — e por quê.
 
-- Zero dependências (Python 3.9+)
+- Zero dependências (Python 3.10+)
+- Versão atual: v0.3.1
 - Sinais clássicos de phishing: imitação de marca, typosquatting, encurtadores, idade do domínio, palavras de urgência e mais
 - Explicações bilíngues para quem não é técnico
 - Saída JSON disponível para scripts

@@ -14,6 +14,9 @@ included. Posts are bilingual: English first, Portuguese below.
 First project: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
 paste a suspicious link, get a plain-language verdict: scam or not, and why.
 
+Open-source contributions so far: merged pull requests in Sherlock,
+mcp-guardian, Maigret, is-a-dev (twice) and secator.
+
 More projects: see the [Tools](/tools/) page.
 
 ---
@@ -30,5 +33,8 @@ embaixo.
 Primeiro projeto: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
 cole um link suspeito e receba um veredito em linguagem simples: é golpe ou
 não, e por quê.
+
+Contribuições open source até aqui: pull requests mergeados em Sherlock,
+mcp-guardian, Maigret, is-a-dev (duas vezes) e secator.
 
 Mais projetos: veja a página [Ferramentas / Tools](/tools/).

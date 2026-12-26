@@ -1,9 +1,10 @@
 # 0x52r — building in the dark 🌑
 
 Cybersecurity notes from zero, bilingual (EN first, PT-BR below), anonymous
-by design: no real name, no email, no analytics, no comments.
+by design: no real name, no email, no comments. Private analytics only
+(GoatCounter), with no public pageview counter.
 
-Live at **https://0x52r.github.io** · Built with
+Live at **https://0x52r.is-a.dev** · Built with
 [Jekyll](https://jekyllrb.com) + [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy),
 deployed by GitHub Actions to GitHub Pages.
 
@@ -27,5 +28,6 @@ Push to `main` and the site rebuilds itself.
 ## Rules of the dark
 
 - Nothing here links back to a real-world identity.
-- No trackers, no comment systems, no personal socials.
+- Private analytics only (GoatCounter, no public counter); no comment
+  systems, no personal socials.
 - Lab only: everything described is defensive or done in a safe environment.
