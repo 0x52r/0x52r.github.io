@@ -5,36 +5,18 @@ order: 4
 
 ## 0x52 = 'R'
 
-Learning cybersecurity from zero, in public, in the dark. 🌑
+This is my cybersecurity lab notebook. I study how people and AI models make security decisions, build tools to explain warning signs, and share what I learn along the way.
 
-This blog is my lab notebook: phishing and how to spot it, Python, Linux,
-networks, and open-source contributions — written as I learn, mistakes
-included. Posts are bilingual: English first, Portuguese below.
+I started from zero. I still learn in public, including when an experiment fails or a result changes my mind. Each post appears in English first, then in Brazilian Portuguese.
 
-First project: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
-paste a suspicious link, get a plain-language verdict: scam or not, and why.
-
-Open-source contributions so far: merged pull requests in Sherlock,
-mcp-guardian, Maigret, is-a-dev (twice) and secator.
-
-More projects: see the [Tools](/tools/) page.
+[Explore the tools and research](/tools/) · [See my open-source contributions](https://github.com/0x52r/0x52r/blob/main/CONTRIBUTIONS.md)
 
 ---
 
 ## 0x52 = 'R'
 
-Aprendendo cibersegurança do zero, em público, no escuro. 🌑
+Este é meu caderno de laboratório de cibersegurança. Estudo como pessoas e modelos de IA tomam decisões de segurança, crio ferramentas para explicar sinais de alerta e compartilho o que aprendo pelo caminho.
 
-Este blog é meu caderno de laboratório: phishing e como identificá-lo,
-Python, Linux, redes e contribuições open source — escrito enquanto aprendo,
-com os erros incluídos. Os posts são bilíngues: inglês primeiro, português
-embaixo.
+Comecei do zero. Continuo aprendendo em público, inclusive quando um experimento falha ou um resultado me faz mudar de ideia. Cada artigo aparece primeiro em inglês e depois em português brasileiro.
 
-Primeiro projeto: [**phish-or-not**](https://github.com/0x52r/phish-or-not) —
-cole um link suspeito e receba um veredito em linguagem simples: é golpe ou
-não, e por quê.
-
-Contribuições open source até aqui: pull requests mergeados em Sherlock,
-mcp-guardian, Maigret, is-a-dev (duas vezes) e secator.
-
-Mais projetos: veja a página [Ferramentas / Tools](/tools/).
+[Conheça as ferramentas e a pesquisa](/tools/) · [Veja minhas contribuições em código aberto](https://github.com/0x52r/0x52r/blob/main/CONTRIBUTIONS.md)
