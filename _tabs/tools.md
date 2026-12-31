@@ -3,44 +3,36 @@ icon: fas fa-wrench
 order: 2
 ---
 
-## Tools
+## Tools and research
 
-Practical tools built while learning cybersecurity in public.
+### [inject-or-not](https://github.com/0x52r/inject-or-not)
+
+Does language affect how a local AI model handles security alerts? The pilot compared English and Brazilian Portuguese using one model and 20 synthetic alerts. The results describe that experiment, not either language in general.
+
+[Read the pilot and its limitations](https://github.com/0x52r/inject-or-not#results)
 
 ### [phish-or-not](https://github.com/0x52r/phish-or-not)
 
-Paste a suspicious link. Get a plain-English (and PT-BR) verdict: scam or not — and why.
+An educational tool that explains why a link looks suspicious. A low score does not prove a link is safe.
 
-- Zero dependencies (Python 3.10+)
-- Current release: v0.3.1
-- Classic phishing signals: brand impersonation, typosquatting, shorteners, domain age, urgency words, and more
-- Bilingual explanations for non-technical users
-- JSON output available for scripting
+[Web release v0.4](https://github.com/0x52r/phish-or-not/releases/tag/v0.4) · [Python package metadata: v0.3.1](https://github.com/0x52r/phish-or-not/blob/main/pyproject.toml)
 
-```bash
-git clone https://github.com/0x52r/phish-or-not.git
-cd phish-or-not
-python3 phish_or_not.py "http://nubank-seguro-login.xyz/verifique-sua-senha"
-```
+Try the CLI with a fictional URL and `--offline` rather than submitting a private link to the web service.
 
 ---
 
-## Ferramentas
+## Ferramentas e pesquisa
 
-Ferramentas práticas construídas enquanto aprendo cibersegurança em público.
+### [inject-or-not](https://github.com/0x52r/inject-or-not)
+
+O idioma influencia como um modelo de IA local faz a triagem de alertas de segurança? O piloto comparou inglês e português brasileiro usando um modelo e 20 alertas sintéticos. Os resultados descrevem esse experimento, não os idiomas em geral.
+
+[Confira o piloto e suas limitações](https://github.com/0x52r/inject-or-not#resultados)
 
 ### [phish-or-not](https://github.com/0x52r/phish-or-not)
 
-Cole um link suspeito e receba um veredito em português simples: parece golpe ou não — e por quê.
+Uma ferramenta educativa que explica por que um link parece suspeito. Uma pontuação baixa não comprova que o link é seguro.
 
-- Zero dependências (Python 3.10+)
-- Versão atual: v0.3.1
-- Sinais clássicos de phishing: imitação de marca, typosquatting, encurtadores, idade do domínio, palavras de urgência e mais
-- Explicações bilíngues para quem não é técnico
-- Saída JSON disponível para scripts
+[Versão web v0.4](https://github.com/0x52r/phish-or-not/releases/tag/v0.4) · [Versão declarada no pacote Python: v0.3.1](https://github.com/0x52r/phish-or-not/blob/main/pyproject.toml)
 
-```bash
-git clone https://github.com/0x52r/phish-or-not.git
-cd phish-or-not
-python3 phish_or_not.py "http://nubank-seguro-login.xyz/verifique-sua-senha" --lang pt
-```
+Para experimentar, use um endereço fictício na linha de comando com `--offline`, em vez de enviar um link privado ao serviço web.
